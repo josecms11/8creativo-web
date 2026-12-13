@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda | 8 Creativo</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#27306B">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(/assets/fonts/nunito-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:900;font-display:swap;src:url(/assets/fonts/nunito-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:Arimo;font-weight:400;font-display:swap;src:url(/assets/fonts/arimo-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Arimo;font-weight:700;font-display:swap;src:url(/assets/fonts/arimo-latin-700-normal.woff2) format("woff2")}
+:root{--navy:#27306B;--green:#00AF72;--green-d:#008A5A;--gray:#DEE4E5;--soft:#F3F5F6;--ink:#231F20;--txt:#4A5068;--yellow:#FFC93C;--mint:#E3F7EE}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Arimo,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:Nunito,"Arial Rounded MT Bold",sans-serif;font-weight:900;color:var(--navy);letter-spacing:-.02em;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;border:0;font:700 16px Arimo,sans-serif;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(39,48,107,.22)}
+.bg{background:var(--green-d);color:#fff}.bn{background:var(--navy);color:#fff}.bo{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.internal{background:var(--yellow);color:var(--ink);text-align:center;font-size:14px;font-weight:700;padding:8px 16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.top img{height:44px;width:auto;display:block}
+.cartbtn{position:relative;background:var(--navy);color:#fff;border:0;border-radius:999px;min-height:48px;padding:0 20px;font:700 16px Arimo,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:10px}
+.cartbtn b{background:var(--green);border-radius:999px;min-width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+.cartbtn b.bump{animation:pop .4s}
+</style>
+<div class="internal">Vista interna de 8 Creativo · No publicada · Precios de muestra</div>
+<header class="wrap top">
+  <a href="/" aria-label="Inicio"><img src="/assets/img/logo-ocho-creativo.svg" alt="Ocho Creativo" width="416" height="135"></a>
+  <button class="cartbtn" id="openCart" type="button">Carrito <b id="count">0</b></button>
+</header>
+
+<style>
+.hero{padding:40px 0 60px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,5vw,72px);line-height:1.02}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero p{font-size:20px;color:var(--txt);max-width:540px;margin:20px 0 0}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.badges span{background:var(--soft);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:700;color:var(--navy)}
+.stack{position:relative;height:320px}
+.stack div{position:absolute;border-radius:28px;padding:22px;width:70%;box-shadow:0 30px 60px rgba(39,48,107,.18);animation:up .8s cubic-bezier(.16,.84,.24,1) both}
+.stack div:nth-child(1){left:0;top:20px;background:var(--navy);color:#fff;transform:rotate(-4deg)}
+.stack div:nth-child(2){left:18%;top:90px;background:var(--mint);animation-delay:.15s}
+.stack div:nth-child(3){left:32%;top:170px;background:var(--yellow);animation-delay:.3s;transform:rotate(3deg)}
+.stack small{font-size:12px;font-weight:700;opacity:.8}.stack strong{display:block;font:900 22px Nunito,sans-serif;margin-top:4px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.stack{height:300px}}
+</style>
+<section class="wrap hero">
+  <div>
+    <h1>Aprende a hacerlo tú.<br><em>Llévatelo hoy.</em></h1>
+    <p>Cursos, herramientas para Claude y proyectos a la medida de 8 Creativo. Todo pensado para que tu negocio trabaje solo.</p>
+    <div class="badges"><span>Acceso inmediato</span><span>Casos de negocios reales</span><span>Sin rollo técnico</span></div>
+  </div>
+  <div class="stack" aria-hidden="true">
+    <div><small>Curso completo</small><strong>Sistema 8C</strong></div>
+    <div><small>Herramienta</small><strong>Kit 8C para Claude</strong></div>
+    <div><small>Gratis</small><strong>Saca tu negocio del WhatsApp</strong></div>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--gray);background:#fff;font:700 15px Arimo,sans-serif;color:var(--navy);cursor:pointer;transition:background .2s,border-color .2s}
+.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px;padding-bottom:90px}
+.card{background:var(--soft);border-radius:30px;padding:28px;display:flex;flex-direction:column;gap:12px;animation:up .6s cubic-bezier(.16,.84,.24,1) both;transition:transform .35s cubic-bezier(.16,.84,.24,1),box-shadow .35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 46px rgba(39,48,107,.14)}
+.card.feat{background:var(--navy)}.card.feat h3,.card.feat .price{color:#fff}.card.feat p,.card.feat li{color:#D5DAEC}
+.art{height:120px;border-radius:20px;display:flex;align-items:center;justify-content:center;font:900 40px Nunito,sans-serif;color:#fff;position:relative;overflow:hidden}
+.art::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.14);right:-40px;top:-50px}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;border-radius:999px;padding:5px 11px;background:#fff;color:var(--green-d)}
+.card h3{font-size:24px;line-height:1.12}
+.card p{margin:0;font-size:16px;color:var(--txt)}
+.card ul{margin:0;padding-left:18px;font-size:15px;color:var(--txt)}
+.buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px}
+.price{font:900 28px Nunito,sans-serif;color:var(--navy)}.price small{font:700 13px Arimo,sans-serif;opacity:.7}
+.add.on{background:var(--green)}.card.feat .add{background:var(--green-d)}
+</style>
+<main class="wrap" id="catalogo">
+  <h2 style="font-size:clamp(32px,3.6vw,52px);margin-bottom:20px">Catálogo</h2>
+  <div class="tabs" role="group" aria-label="Filtrar">
+    <button type="button" data-f="todo" aria-pressed="true">Todo</button>
+    <button type="button" data-f="curso" aria-pressed="false">Cursos</button>
+    <button type="button" data-f="herr" aria-pressed="false">Herramientas</button>
+    <button type="button" data-f="serv" aria-pressed="false">Lo hacemos por ti</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(35,31,32,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:20}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:#fff;z-index:21;transform:translateX(100%);transition:transform .45s cubic-bezier(.16,.84,.24,1);display:flex;flex-direction:column;padding:26px}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.x{width:44px;height:44px;border-radius:50%;border:2px solid var(--gray);background:#fff;font-size:20px;cursor:pointer}
+.items{flex:1;overflow:auto;display:grid;gap:12px;align-content:start}
+.it{display:flex;justify-content:space-between;gap:12px;background:var(--soft);border-radius:18px;padding:14px 16px;animation:up .35s both}
+.it b{color:var(--navy);font-family:Nunito,sans-serif;font-weight:900}.it button{border:0;background:none;color:var(--txt);cursor:pointer;font-size:14px;text-decoration:underline;min-height:32px}
+.tot{border-top:2px solid var(--gray);padding-top:16px;display:grid;gap:12px}
+.tot div{display:flex;justify-content:space-between;font:900 22px Nunito,sans-serif;color:var(--navy)}
+.soon{font-size:13px;color:var(--txt);text-align:center}
+.empty{color:var(--txt)}
+</style>
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Carrito">
+  <div class="dh"><h2 style="font-size:28px">Tu carrito</h2><button class="x" id="closeCart" type="button" aria-label="Cerrar">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="tot"><div><span>Total</span><span id="total">$0</span></div>
+    <button class="btn bg" type="button" disabled style="opacity:.55;cursor:not-allowed">Pagar</button>
+    <p class="soon">Los pagos se activan cuando abramos la tienda.</p></div>
+</aside>
+
+<footer class="wrap" style="border-top:1px solid var(--gray);padding:28px 24px;color:var(--txt);font-size:14px">8 Creativo · Monterrey, N.L. · hola@8creativo.info</footer>
+
+<script>
+{
+const P=[
+ {id:'c0',f:'curso',tag:'Gratis · 5 días',t:'Saca tu negocio del WhatsApp',d:'Un correo diario con una tarea práctica para ordenar pedidos, respuestas y cobros.',l:['5 lecciones por correo','Plantillas de respuestas','Lista de 10 tareas para automatizar'],p:0,c:'#00AF72',a:'5'},
+ {id:'c1',f:'curso',tag:'Curso corto',t:'Tu negocio en un tablero en un fin de semana',d:'Ventas, gastos y pendientes en una sola pantalla, armado por ti con Claude.',l:['8 lecciones en video','Plantilla de tablero','Prompts listos para Claude'],p:499,c:'#27306B',a:'48h'},
+ {id:'c2',f:'curso',tag:'Curso completo',t:'Sistema 8C: automatiza, mide y vende',d:'Procesos, automatización, tablero y seguimiento de clientes con inteligencia artificial.',l:['6 módulos, 30 lecciones','Plantillas y kit de prompts','Sesión de dudas en vivo'],p:2490,c:'#008A5A',a:'8C',feat:1},
+ {id:'c3',f:'curso',tag:'Para marcas',t:'Campañas que se juegan',d:'Diseña una dinámica gamificada que capture datos en tu próximo evento.',l:['Taller de 3 horas','Plantilla de bases del concurso','Casos reales de 8 Creativo'],p:1290,c:'#FFC93C',a:'▶'},
+ {id:'h1',f:'herr',tag:'Herramienta',t:'Kit 8C para Claude',d:'Skills listas para instalar: preguntas frecuentes, cotizaciones, corte del día y contenido semanal.',l:['5 skills listas','Guía de instalación en 5 minutos','Actualizaciones incluidas'],p:899,c:'#27306B',a:'Kit'},
+ {id:'h2',f:'herr',tag:'Suscripción',t:'Plataforma 8C',d:'Tu negocio en un tablero conectado a Claude. Pregúntale lo que necesites y te responde con tus datos.',l:['Tablero en la nube','Conector para Claude','Soporte por WhatsApp'],p:399,m:1,c:'#00AF72',a:'∞'},
+ {id:'s1',f:'serv',tag:'Lo hacemos por ti',t:'Diagnóstico a fondo',d:'Revisamos tu operación y te entregamos el plano de lo que conviene automatizar y construir.',l:['Sesión de 90 minutos','Plano de tu sistema','Plan de 30 días'],p:1500,c:'#231F20',a:'1:1'},
+ {id:'s2',f:'serv',tag:'Proyecto a la medida',t:'Tu sistema 8C, construido',d:'Diseñamos, construimos y dejamos funcionando el sistema de tu empresa.',l:['Diseño y desarrollo','Capacitación a tu equipo','Acompañamiento de lanzamiento'],p:null,c:'#27306B',a:'8'}
+];
+const money=n=>'$'+n.toLocaleString('es-MX');
+let cart=[];
+const grid=document.getElementById('grid');
+function render(f){grid.innerHTML=P.filter(x=>f==='todo'||x.f===f).map((x,i)=>`<article class="card${x.feat?' feat':''}" style="animation-delay:${i*70}ms"><div class="art" style="background:${x.c}">${x.a}</div><span class="tag">${x.tag}</span><h3>${x.t}</h3><p>${x.d}</p><ul>${x.l.map(z=>`<li>${z}</li>`).join('')}</ul><div class="buy"><span class="price">${x.p===null?'Cotización':x.p===0?'Gratis':money(x.p)}${x.m?' <small>/ mes</small>':''}${x.p?' <small>MXN</small>':''}</span>${x.p===null?`<a class="btn bo" href="/#diagnostico">Cotizar</a>`:`<button class="btn bn add${cart.includes(x.id)?' on':''}" type="button" data-id="${x.id}">${cart.includes(x.id)?'En carrito':'Agregar'}</button>`}</div></article>`).join('')}
+let cur='todo';render(cur);
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(z=>z.setAttribute('aria-pressed',z===b));cur=b.dataset.f;render(cur)}));
+const cnt=document.getElementById('count'),items=document.getElementById('items'),tot=document.getElementById('total');
+function sync(){cnt.textContent=cart.length;cnt.classList.remove('bump');void cnt.offsetWidth;cnt.classList.add('bump');
+ items.innerHTML=cart.length?cart.map(id=>{const x=P.find(p=>p.id===id);return `<div class="it"><div><b>${x.t}</b><br><span style="font-size:14px;color:var(--txt)">${x.p?money(x.p)+(x.m?' / mes':''):'Gratis'}</span></div><button type="button" data-rm="${id}">Quitar</button></div>`}).join(''):'<p class="empty">Tu carrito está vacío.</p>';
+ tot.textContent=money(cart.reduce((s,id)=>s+(P.find(p=>p.id===id).p||0),0));render(cur)}
+grid.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;const id=b.dataset.id;if(!cart.includes(id))cart.push(id);sync();open()});
+items.addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;cart=cart.filter(i=>i!==b.dataset.rm);sync()});
+const ov=document.getElementById('ov'),dr=document.getElementById('drawer');
+function open(){ov.classList.add('on');dr.classList.add('on')}function close(){ov.classList.remove('on');dr.classList.remove('on')}
+document.getElementById('openCart').addEventListener('click',open);document.getElementById('closeCart').addEventListener('click',close);ov.addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+sync();
+}
+</script>
+</body>
+</html>

@@ -1229,6 +1229,49 @@ section.cta{margin-top:28px}
 @media (prefers-reduced-motion:reduce){.pviz *,.dm-c,.dm-msg,.dm-file,.tbars i,.typing,.tmock .a p{animation:none!important;opacity:1!important}.typing{display:none}}
 .dcopy .lead{margin-top:18px}.pcard h3,.pcard p{text-align:left}
 @media(max-width:900px){.diag{padding-top:60px}}
+/* ===== hero: reproductor de lección ===== */
+.lps{background:#fff!important}
+.lp-top{display:flex;justify-content:space-between;align-items:center;padding:20px 18px 14px;background:var(--navy);color:#fff}
+.lp-top b{font-family:Nunito,sans-serif;font-weight:900;font-size:18px;display:block}.lp-top small{font-size:11px;color:#AEB6D6}
+.xp{background:var(--yellow);color:var(--ink);font-family:Nunito,sans-serif;font-weight:900;font-size:13px;padding:5px 10px;border-radius:10px;animation:xppop 7s infinite}
+.lp-title{padding:14px 18px 6px}.lp-title span{font-size:11px;font-weight:700;color:var(--green-d)}
+.lp-title h4{margin:4px 0 0;font-family:Nunito,sans-serif;font-weight:900;font-size:19px;color:var(--navy);line-height:1.15}
+.lp-chat{flex:1;display:flex;flex-direction:column;gap:8px;padding:8px 14px;background:var(--soft);margin:6px 12px;border-radius:18px;overflow:hidden}
+.lc{max-width:86%;font-size:12.5px;line-height:1.4;padding:8px 11px;border-radius:14px;animation:lcseq 7s infinite both}
+.lc small{display:block;font-size:10px;font-weight:700;opacity:.8;margin-bottom:2px}
+.in1,.in2{align-self:flex-start;background:#fff;color:var(--ink);border-bottom-left-radius:4px}
+.out1,.out2{align-self:flex-end;background:var(--green-d);color:#fff;border-bottom-right-radius:4px}
+.in1{animation-delay:.2s}.out1{animation-delay:1.1s}.in2{animation-delay:2.4s}.out2{animation-delay:3.2s}
+.lp-mods{list-style:none;margin:8px 14px 10px;padding:0;display:grid;gap:6px}
+.lp-mods li{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;color:var(--navy);position:relative}
+.lp-mods i{font-style:normal;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;background:var(--gray);color:var(--navy);flex:none}
+.lp-mods .done i{background:var(--green-d);color:#fff}.lp-mods .now i{background:var(--yellow)}.lp-mods .lock{opacity:.45}
+.pb{margin-left:auto;width:70px;height:7px;border-radius:4px;background:var(--gray);overflow:hidden}.pb b{display:block;height:100%;background:var(--green);animation:pbfill 7s infinite}
+.lp .controls{padding:12px}.lp-btn{width:100%;min-height:52px;font-size:16px;pointer-events:none;animation:btnglow 7s infinite}
+@keyframes lcseq{0%{opacity:0;transform:translateY(10px) scale(.96)}8%,85%{opacity:1;transform:none}93%,100%{opacity:0}}
+@keyframes pbfill{0%{width:5%}60%,90%{width:100%}100%{width:100%}}
+@keyframes xppop{0%,62%{transform:scale(1)}68%{transform:scale(1.3) rotate(-6deg)}74%,100%{transform:scale(1)}}
+@keyframes btnglow{0%,60%{filter:none}66%{filter:brightness(1.15)}72%,100%{filter:none}}
+/* ===== cursos: escuela ===== */
+.eyebrow{display:inline-block;font-family:Nunito,sans-serif;font-weight:900;font-size:16px;color:var(--green-d);background:#E3F7EE;border-radius:999px;padding:6px 14px;margin-bottom:14px}
+.route{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:0 0 44px}
+.rstep{position:relative;z-index:1;background:#fff;border-radius:24px;padding:24px}
+.rstep i{font-style:normal;width:46px;height:46px;border-radius:14px;background:var(--navy);color:#fff;font-family:Nunito,sans-serif;font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 0 var(--green-d)}
+.rstep h3{font-family:Nunito,sans-serif;font-weight:900;font-size:20px;color:var(--navy);margin:16px 0 6px}.rstep p{margin:0;color:var(--txt);font-size:15px;line-height:1.5}
+.rline{position:absolute;left:4%;right:4%;top:47px;height:4px;background:var(--gray);border-radius:2px;z-index:0}
+.rline b{display:block;height:100%;width:0;background:var(--green);border-radius:2px;transition:width 2.4s cubic-bezier(.16,.84,.24,1)}
+.route.go .rline b{width:100%}
+@media(max-width:900px){.route{grid-template-columns:1fr 1fr}.rline{display:none}}
+@media(max-width:520px){.route{grid-template-columns:1fr}}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:36px}
+.hitem{display:flex;gap:16px;align-items:flex-start}
+.hic{width:48px;height:48px;border-radius:50%;background:var(--green-d);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;flex:none}
+.hitem h3{font-family:Nunito,sans-serif;font-weight:900;font-size:20px;color:var(--navy);margin:2px 0 4px}.hitem p{margin:0;color:var(--txt);font-size:16px;line-height:1.5}
+/* ===== demo de juego dentro de "Juegos" ===== */
+.demo-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px;margin-bottom:70px}
+.demo-copy{flex:1 1 340px}.demo-copy h3{font-size:clamp(30px,3vw,48px);line-height:1.05;margin:0 0 14px}
+.demo-row .phone-wrap{flex:0 0 auto;margin:0 auto}
+@media (prefers-reduced-motion:reduce){.lc,.xp,.pb b,.lp-btn{animation:none!important;opacity:1!important}.pb b{width:60%}}
 
 </style>
 </head>
@@ -1239,11 +1282,10 @@ section.cta{margin-top:28px}
 <header class="wrap nav">
   <a href="/" aria-label="8 Creativo, inicio"><img class="logo" src="/assets/img/logo-ocho-creativo.svg" alt="Ocho Creativo" width="416" height="135"></a>
   <nav class="nav-links" aria-label="Principal">
-    <a class="txt" href="#aprende">Aprende</a>
     <a class="txt" href="#cursos">Cursos</a>
+    <a class="txt" href="#aprende">Aprende gratis</a>
     <a class="txt" href="#herramientas">Herramientas</a>
-    <a class="txt" href="#juegos">Juegos</a>
-    <a class="txt" href="#trabajo">Trabajo</a>
+    <a class="txt" href="#servicios">Lo hacemos por ti</a>
     <a class="nav-ig" href="https://www.instagram.com/8creativo.agencia/" target="_blank" rel="noopener" aria-label="Instagram de 8 Creativo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#FFFFFF"/></svg></a>
     <a class="btn btn-green nav-wa" href="#diagnostico"><span>Diagnóstico gratis</span></a>
   </nav>
@@ -1254,55 +1296,37 @@ section.cta{margin-top:28px}
 <section class="wrap hero">
   <img class="hero-bg" src="/assets/img/ocho.png" alt="" aria-hidden="true" width="962" height="1400">
   <div class="hero-copy">
-    <div class="pill in"><span class="dot"></span>Tecnología e IA para negocios · Monterrey</div>
-    <h1 class="display in d1">Haz que tu negocio<br><span class="rot" aria-live="off"><span class="on">trabaje solo.</span> <span>venda más.</span> <span>se ordene.</span> <span>se juegue.</span></span></h1>
-    <p class="lead in d2" style="max-width:500px">Te enseñamos a automatizarlo con inteligencia artificial, paso a paso. Y si prefieres, lo diseñamos y lo construimos por ti.</p>
+    <div class="pill in"><span class="dot"></span>Escuela de IA para negocios · Monterrey</div>
+    <h1 class="display in d1">Haz que tu negocio<br><span class="rot" aria-live="off"><span class="on">trabaje solo.</span> <span>venda más.</span> <span>se ordene.</span> <span>no dependa de ti.</span></span></h1>
+    <p class="lead in d2" style="max-width:500px">Cursos prácticos para automatizar tu negocio con inteligencia artificial y Claude. Aprendes haciendo, con casos reales. Y si prefieres, lo construimos por ti.</p>
     <div class="hero-ctas in d3">
-      <a class="btn btn-green" href="#aprende">Aprende gratis<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="hint" href="#demo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#00AF72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Juega el demo</a>
+      <a class="btn btn-green" href="#cursos">Ver cursos<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="hint" href="#aprende"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#00AF72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Aprende gratis</a>
     </div>
   </div>
 
-  <div class="phone-wrap in d2" id="demo">
-  <div class="phone" role="region" aria-label="Demo jugable: Burger Stack">
-    <div class="screen pre" id="screen">
-      <div class="hud">
-        <div><span class="hud-t">BURGER STACK</span><small>Burgers: <span id="burgers">0</span></small></div>
-        <div class="hearts" id="hearts" aria-label="Vidas"></div>
-        <div class="score" id="score">00000</div>
+  <div class="phone-wrap in d2" id="leccion">
+  <div class="phone lp" role="img" aria-label="Ejemplo de lección: contestar WhatsApp con Claude">
+    <div class="screen lps">
+      <div class="lp-top"><div><b>Escuela 8C</b><small>Curso: Saca tu negocio del WhatsApp</small></div><span class="xp">+50 XP</span></div>
+      <div class="lp-title"><span>Lección 3 de 5</span><h4>Contesta WhatsApp con Claude</h4></div>
+      <div class="lp-chat">
+        <div class="lc in1">¿Precio del taco al pastor?</div>
+        <div class="lc out1"><small>Claude · respuesta automática</small>Hola, el taco al pastor está en $25. ¿Te lo preparamos para recoger o a domicilio?</div>
+        <div class="lc in2">A domicilio, 4 por favor</div>
+        <div class="lc out2"><small>Claude</small>Listo: 4 tacos, $100. Te mando el link de pago.</div>
       </div>
-      <div class="field" id="field">
-        <div class="kitchen" aria-hidden="true">
-          <div class="shelf"><i></i><i></i><i></i><i></i></div>
-          <div class="tickets"><span></span><span></span><span></span></div>
-          <div class="lamp"><i></i></div>
-          <div class="counter"><div class="grill"><span class="sz s1"></span><span class="sz s2"></span><span class="sz s3"></span><i class="pt p1"></i><i class="pt p2"></i></div><div class="bell"></div></div>
-        </div>
-        <div class="awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="rail"></div>
-        <div class="crane" id="crane"><div class="trolley"></div><div class="rope"></div><div class="hang"><img id="item" src="/assets/img/patty.svg" alt="Carne" width="106" height="20"></div></div>
-        <div class="combo" id="combo"></div>
-        <div class="msg" id="msg" role="status"></div>
-        <div class="stackwrap" id="stack"><div class="plate"></div></div>
-        <div class="overlay ov-start" id="ovStart"><div class="shop-awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="open-sign" aria-hidden="true">ABIERTO</div>
-          <div class="ov-burger" aria-hidden="true"><img src="/assets/img/top.svg" alt="" width="100"><img src="/assets/img/tomato.svg" alt="" width="100"><img src="/assets/img/lettuce.svg" alt="" width="112"><img src="/assets/img/cheese.svg" alt="" width="108"><img src="/assets/img/patty.svg" alt="" width="106"><img src="/assets/img/bun.svg" alt="" width="100"><span class="ov-plate"></span></div>
-          <span class="ov-title">Arma la burger</span>
-          <span class="ov-txt">Suelta cada ingrediente justo encima. Si cae un calcetín, ¡déjalo pasar!</span>
-          <button type="button" class="press" id="btnStart">JUGAR</button>
-        </div>
-        <div class="overlay ov-over" id="ovOver" hidden>
-          <span class="ov-title">¡Fin del juego!</span>
-          <span class="ov-score" id="final">00000</span>
-          <span style="font-size:14px;color:#C9CBD3">Mejor puntaje: <span id="best">00000</span></span>
-          <div class="ov-box">Así compiten tus clientes por premios, con tu marca.</div>
-          <button type="button" class="press" id="btnAgain" style="border-color:#fff">OTRA VEZ</button>
-        </div>
-      </div>
-      <div class="controls"><button type="button" class="press" id="btnDrop">SOLTAR</button></div>
+      <ul class="lp-mods">
+        <li class="done"><i>✓</i>Qué es Claude</li>
+        <li class="done"><i>✓</i>Tu primer instructivo</li>
+        <li class="now"><i>3</i>Contesta WhatsApp<span class="pb"><b></b></span></li>
+        <li class="lock"><i>4</i>Pedidos en una lista</li>
+      </ul>
+      <div class="controls"><button type="button" class="press lp-btn" tabindex="-1">SIGUIENTE LECCIÓN</button></div>
     </div>
   </div>
-  <p class="phone-cap">Así se vería con tu marca ↑</p>
-  </div>
+  <p class="phone-cap">Así se aprende en la Escuela 8C ↑</p>
+</div>
 
 </section>
 
@@ -1343,6 +1367,52 @@ section.cta{margin-top:28px}
   </div>
 </section>
 
+<section class="courses" id="cursos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Escuela 8C</span>
+      <h2 class="display h2 rv">Hazlo tú<br>con Claude.</h2></div>
+      <p class="lead rv">Cursos prácticos para que tu negocio funcione con inteligencia artificial. Cada lección la aplicas el mismo día.</p>
+    </div>
+    <div class="route" aria-label="Ruta de aprendizaje">
+      <div class="rstep rv" style="--i:0"><i>1</i><h3>Entiende la IA</h3><p>Qué es Claude y qué puede hacer por tu negocio hoy.</p></div>
+      <div class="rstep rv" style="--i:1"><i>2</i><h3>Automatiza lo repetitivo</h3><p>WhatsApp, pedidos, cobros y cotizaciones en piloto automático.</p></div>
+      <div class="rstep rv" style="--i:2"><i>3</i><h3>Mide con tu tablero</h3><p>Ventas, gastos y pendientes en una sola pantalla.</p></div>
+      <div class="rstep rv" style="--i:3"><i>4</i><h3>Vende más</h3><p>Seguimiento de clientes y contenido que atrae prospectos.</p></div>
+      <span class="rline" aria-hidden="true"><b></b></span>
+    </div>
+    <div class="cgrid">
+      <article class="ccard rv" style="--i:0">
+        <span class="lvl">Gratis · 5 días</span>
+        <h3>Saca tu negocio del WhatsApp</h3>
+        <p>Un correo diario con una tarea práctica para ordenar pedidos, respuestas y cobros.</p>
+        <div class="prog"><b></b></div>
+        <a class="btn btn-green" href="https://wa.me/528187083082?text=Hola%208%20Creativo%2C%20quiero%20el%20curso%20gratis%20%22Saca%20tu%20negocio%20del%20WhatsApp%22" target="_blank" rel="noopener">Quiero el curso gratis</a>
+      </article>
+      <article class="ccard rv" style="--i:1">
+        <span class="lvl">Curso corto</span>
+        <h3>Tu negocio en un tablero en un fin de semana</h3>
+        <p>Ventas, gastos y pendientes en una sola pantalla, armado por ti con ayuda de Claude.</p>
+        <div class="prog"><b></b></div>
+        <a class="btn btn-navy" href="https://wa.me/528187083082?text=Hola%208%20Creativo%2C%20quiero%20entrar%20a%20la%20lista%20del%20curso%20%22Tu%20negocio%20en%20un%20tablero%22" target="_blank" rel="noopener">Unirme a la lista</a>
+      </article>
+      <article class="ccard rv" style="--i:2">
+        <span class="lvl">Curso completo</span>
+        <h3>Sistema 8C: automatiza, mide y vende</h3>
+        <p>Procesos, automatización, tablero y seguimiento de clientes, todo con inteligencia artificial.</p>
+        <div class="prog"><b></b></div>
+        <a class="btn btn-navy" href="https://wa.me/528187083082?text=Hola%208%20Creativo%2C%20quiero%20entrar%20a%20la%20lista%20del%20curso%20%22Sistema%208C%22" target="_blank" rel="noopener">Unirme a la lista</a>
+      </article>
+    </div>
+
+    <div class="how">
+      <div class="hitem rv" style="--i:0"><span class="hic">▶</span><div><h3>Lecciones cortas</h3><p>De 5 a 8 minutos, con historias y casos de negocios reales.</p></div></div>
+      <div class="hitem rv" style="--i:1"><span class="hic">✓</span><div><h3>Aplicas el mismo día</h3><p>Cada lección trae un ejercicio que haces en tu negocio.</p></div></div>
+      <div class="hitem rv" style="--i:2"><span class="hic">↓</span><div><h3>Plantillas listas</h3><p>Prompts, hojas y guías que copias y usas con Claude.</p></div></div>
+    </div>
+  </div>
+</section>
+
 <section class="learn" id="aprende">
   <div class="wrap">
     <div class="sec-head">
@@ -1369,38 +1439,6 @@ section.cta{margin-top:28px}
   </div>
 </section>
 
-<section class="courses" id="cursos">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="display h2 rv">Hazlo tú con Claude.</h2>
-      <p class="lead rv">Cursos prácticos para que tu negocio funcione con inteligencia artificial. Cada lección la aplicas el mismo día.</p>
-    </div>
-    <div class="cgrid">
-      <article class="ccard rv" style="--i:0">
-        <span class="lvl">Gratis · 5 días</span>
-        <h3>Saca tu negocio del WhatsApp</h3>
-        <p>Un correo diario con una tarea práctica para ordenar pedidos, respuestas y cobros.</p>
-        <div class="prog"><b></b></div>
-        <a class="btn btn-green" href="https://wa.me/528187083082?text=Hola%208%20Creativo%2C%20quiero%20el%20curso%20gratis%20%22Saca%20tu%20negocio%20del%20WhatsApp%22" target="_blank" rel="noopener">Quiero el curso gratis</a>
-      </article>
-      <article class="ccard rv" style="--i:1">
-        <span class="lvl">Curso corto</span>
-        <h3>Tu negocio en un tablero en un fin de semana</h3>
-        <p>Ventas, gastos y pendientes en una sola pantalla, armado por ti con ayuda de Claude.</p>
-        <div class="prog"><b></b></div>
-        <a class="btn btn-navy" href="https://wa.me/528187083082?text=Hola%208%20Creativo%2C%20quiero%20entrar%20a%20la%20lista%20del%20curso%20%22Tu%20negocio%20en%20un%20tablero%22" target="_blank" rel="noopener">Unirme a la lista</a>
-      </article>
-      <article class="ccard rv" style="--i:2">
-        <span class="lvl">Curso completo</span>
-        <h3>Sistema 8C: automatiza, mide y vende</h3>
-        <p>Procesos, automatización, tablero y seguimiento de clientes, todo con inteligencia artificial.</p>
-        <div class="prog"><b></b></div>
-        <a class="btn btn-navy" href="https://wa.me/528187083082?text=Hola%208%20Creativo%2C%20quiero%20entrar%20a%20la%20lista%20del%20curso%20%22Sistema%208C%22" target="_blank" rel="noopener">Unirme a la lista</a>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section class="wrap tools" id="herramientas">
   <div class="tbox">
     <div class="tcopy">
@@ -1420,13 +1458,136 @@ section.cta{margin-top:28px}
   </div>
 </section>
 
+
+
+<section class="wrap services" id="servicios">
+  <div class="sec-head">
+    <h2 class="display h2 rv">Lo hacemos por ti.</h2>
+    <p class="lead rv">Si prefieres no hacerlo tú, lo diseñamos, lo construimos y lo dejamos funcionando. Toca uno para ver más.</p>
+  </div>
+  <div class="sgrid" role="tablist" aria-label="Servicios">
+    <button type="button" class="scard rv" role="tab" id="tab-juegos" aria-controls="pn-juegos" aria-selected="false" data-pn="juegos">
+      <span class="sico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01M7 6h10a5 5 0 0 1 0 10H7A5 5 0 0 1 7 6z"/></svg></span>
+      <h3>Juegos de marca</h3>
+      <p>Campañas de marketing que tus clientes juegan, comparten y te dejan sus datos.</p>
+      <span class="more">Ver más <i>+</i></span>
+      <svg class="snake" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="25" ry="25" pathLength="100"></rect></svg>
+    </button>
+    <button type="button" class="scard rv" role="tab" id="tab-apps" aria-controls="pn-apps" aria-selected="false" data-pn="apps">
+      <span class="sico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 14l-2 1.5L9 17M15 14l2 1.5-2 1.5"/></svg></span>
+      <h3>Sistemas, apps y nube</h3>
+      <p>Tu negocio ordenado en un tablero y automatizado. Desde una página que vende hasta una app completa.</p>
+      <span class="more">Ver más <i>+</i></span>
+      <svg class="snake" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="25" ry="25" pathLength="100"></rect></svg>
+    </button>
+    <button type="button" class="scard rv" role="tab" id="tab-contenido" aria-controls="pn-contenido" aria-selected="false" data-pn="contenido">
+      <span class="sico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h13v10H3zM16 11l5-3v8l-5-3"/></svg></span>
+      <h3>Contenido e IA</h3>
+      <p>Foto, video, cursos y portales creados con inteligencia artificial.</p>
+      <span class="more">Ver más <i>+</i></span>
+      <svg class="snake" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="25" ry="25" pathLength="100"></rect></svg>
+    </button>
+  </div>
+
+  <div class="drawer" id="drawer">
+    <div class="drawer-in">
+      <div class="panel" id="pn-juegos" role="tabpanel" aria-labelledby="tab-juegos" hidden>
+        <div class="pmock" aria-hidden="true">
+          <div class="combo3"><span class="c1">Juego</span><i>+</i><span class="c2">Landing</span><i>+</i><span class="c3">Reels</span></div>
+          <div class="rank"><div><b>1</b>Ana R.<em>18,920</em></div><div><b>2</b>Luis M.<em>16,400</em></div><div class="me"><b>3</b>Tú<em>12,480</em></div></div>
+        </div>
+        <div class="pcopy">
+          <h3>Tu juego, listo para campaña.</h3>
+          <p>Lo diseñamos con tu marca y le sumamos todo lo que necesita para funcionar.</p>
+          <ul class="chips"><li>Registro de jugadores</li><li>Ranking en vivo</li><li>Premios y cupones</li><li>Bases del concurso</li><li>Reporte de resultados</li></ul>
+          <div class="mix"><span class="mix-t">Se combina con</span><p><strong>Apps:</strong> los jugadores entran directo a tu programa de lealtad. <strong>Contenido:</strong> reels que invitan a jugar.</p></div>
+        </div>
+      </div>
+
+      <div class="panel" id="pn-apps" role="tabpanel" aria-labelledby="tab-apps" hidden>
+        <div class="pmock" aria-hidden="true">
+          <div class="app">
+            <div class="app-top"><span></span><b>Reserva tu mesa</b></div>
+            <div class="days"><i>L</i><i>M</i><i class="on">M</i><i>J</i><i>V</i></div>
+            <div class="slots"><span>1:00</span><span>2:00</span><span class="pick">3:00</span><span>4:00</span><span>5:00</span><span>6:00</span></div>
+            <div class="app-ok">✓ Reservado</div>
+          </div>
+        </div>
+        <div class="pcopy">
+          <h3>La herramienta que tu negocio necesita.</h3>
+          <p>Tú nos cuentas la idea; nosotros la diseñamos, la programamos y la ponemos a funcionar.</p>
+          <ul class="chips"><li>Reservaciones y citas</li><li>Membresías y lealtad</li><li>Pagos y suscripciones</li><li>Tiendas en línea</li><li>Paneles de control</li></ul>
+          <div class="mix"><span class="mix-t">Se combina con</span><p><strong>Juegos:</strong> cada jugador se vuelve usuario de tu app. <strong>Contenido:</strong> cursos y videos dentro de tu plataforma.</p></div>
+        </div>
+      </div>
+
+      <div class="panel" id="pn-contenido" role="tabpanel" aria-labelledby="tab-contenido" hidden>
+        <div class="pmock" aria-hidden="true">
+          <div class="course">
+            <div class="player"><span class="rec"><i></i>REC</span><span class="play"></span><span class="bar"><i></i></span></div>
+            <ul class="mods"><li><i></i>Bienvenida</li><li><i></i>Módulo 1</li><li><i></i>Módulo 2</li><li><i></i>Certificado</li></ul>
+          </div>
+        </div>
+        <div class="pcopy">
+          <h3>Contenido que mueve a tu marca.</h3>
+          <p>Producimos foto y video, y con inteligencia artificial convertimos lo que sabes en cursos y portales.</p>
+          <ul class="chips"><li>Reels y fotografía</li><li>Videos institucionales</li><li>Cursos con IA</li><li>Capacitación para tu equipo</li><li>Portales para clientes</li></ul>
+          <div class="mix"><span class="mix-t">Se combina con</span><p><strong>Juegos:</strong> reels que llevan gente a jugar. <strong>Apps:</strong> tus cursos viven dentro de tu propia plataforma.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="games" id="juegos">
   <div class="wrap">
     <div class="sec-head">
-      <h2 class="display h2 rv">Juegos que te<br>traen clientes.</h2>
+      <h2 class="display h2 rv">Juegos de marca que<br>capturan clientes.</h2>
       <p class="lead rv">Algunos ejemplos. Cada giro tiene su reto y diseñamos el juego para resolverlo.</p>
     </div>
-    <div class="ggrid">
+    <div class="demo-row"><div class="demo-copy"><h3 class="display rv">Pruébalo tú: arma la burger.</h3><p class="lead rv">Así compiten tus clientes por premios con tu marca, y te dejan sus datos.</p></div><div class="phone-wrap in d2" id="demo">
+  <div class="phone" role="region" aria-label="Demo jugable: Burger Stack">
+    <div class="screen pre" id="screen">
+      <div class="hud">
+        <div><span class="hud-t">BURGER STACK</span><small>Burgers: <span id="burgers">0</span></small></div>
+        <div class="hearts" id="hearts" aria-label="Vidas"></div>
+        <div class="score" id="score">00000</div>
+      </div>
+      <div class="field" id="field">
+        <div class="kitchen" aria-hidden="true">
+          <div class="shelf"><i></i><i></i><i></i><i></i></div>
+          <div class="tickets"><span></span><span></span><span></span></div>
+          <div class="lamp"><i></i></div>
+          <div class="counter"><div class="grill"><span class="sz s1"></span><span class="sz s2"></span><span class="sz s3"></span><i class="pt p1"></i><i class="pt p2"></i></div><div class="bell"></div></div>
+        </div>
+        <div class="awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="rail"></div>
+        <div class="crane" id="crane"><div class="trolley"></div><div class="rope"></div><div class="hang"><img id="item" src="/assets/img/patty.svg" alt="Carne" width="106" height="20"></div></div>
+        <div class="combo" id="combo"></div>
+        <div class="msg" id="msg" role="status"></div>
+        <div class="stackwrap" id="stack"><div class="plate"></div></div>
+        <div class="overlay ov-start" id="ovStart"><div class="shop-awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="open-sign" aria-hidden="true">ABIERTO</div>
+          <div class="ov-burger" aria-hidden="true"><img src="/assets/img/top.svg" alt="" width="100"><img src="/assets/img/tomato.svg" alt="" width="100"><img src="/assets/img/lettuce.svg" alt="" width="112"><img src="/assets/img/cheese.svg" alt="" width="108"><img src="/assets/img/patty.svg" alt="" width="106"><img src="/assets/img/bun.svg" alt="" width="100"><span class="ov-plate"></span></div>
+          <span class="ov-title">Arma la burger</span>
+          <span class="ov-txt">Suelta cada ingrediente justo encima. Si cae un calcetín, ¡déjalo pasar!</span>
+          <button type="button" class="press" id="btnStart">JUGAR</button>
+        </div>
+        <div class="overlay ov-over" id="ovOver" hidden>
+          <span class="ov-title">¡Fin del juego!</span>
+          <span class="ov-score" id="final">00000</span>
+          <span style="font-size:14px;color:#C9CBD3">Mejor puntaje: <span id="best">00000</span></span>
+          <div class="ov-box">Así compiten tus clientes por premios, con tu marca.</div>
+          <button type="button" class="press" id="btnAgain" style="border-color:#fff">OTRA VEZ</button>
+        </div>
+      </div>
+      <div class="controls"><button type="button" class="press" id="btnDrop">SOLTAR</button></div>
+    </div>
+  </div>
+  <p class="phone-cap">Así se vería con tu marca ↑</p>
+  </div>
+
+</div>
+<div class="ggrid">
 
       <figure class="gcard rv">
         <div class="gstage">
@@ -1506,86 +1667,6 @@ section.cta{margin-top:28px}
     </div>
   </div>
 </section>
-
-<section class="wrap services" id="servicios">
-  <div class="sec-head">
-    <h2 class="display h2 rv">Lo que creamos.</h2>
-    <p class="lead rv">Tres servicios que funcionan solos y se potencian juntos. Toca uno para ver más.</p>
-  </div>
-  <div class="sgrid" role="tablist" aria-label="Servicios">
-    <button type="button" class="scard rv" role="tab" id="tab-juegos" aria-controls="pn-juegos" aria-selected="false" data-pn="juegos">
-      <span class="sico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01M7 6h10a5 5 0 0 1 0 10H7A5 5 0 0 1 7 6z"/></svg></span>
-      <h3>Juegos de marca</h3>
-      <p>Campañas de marketing que tus clientes juegan, comparten y te dejan sus datos.</p>
-      <span class="more">Ver más <i>+</i></span>
-      <svg class="snake" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="25" ry="25" pathLength="100"></rect></svg>
-    </button>
-    <button type="button" class="scard rv" role="tab" id="tab-apps" aria-controls="pn-apps" aria-selected="false" data-pn="apps">
-      <span class="sico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 14l-2 1.5L9 17M15 14l2 1.5-2 1.5"/></svg></span>
-      <h3>Sistemas, apps y nube</h3>
-      <p>Tu negocio ordenado en un tablero y automatizado. Desde una página que vende hasta una app completa.</p>
-      <span class="more">Ver más <i>+</i></span>
-      <svg class="snake" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="25" ry="25" pathLength="100"></rect></svg>
-    </button>
-    <button type="button" class="scard rv" role="tab" id="tab-contenido" aria-controls="pn-contenido" aria-selected="false" data-pn="contenido">
-      <span class="sico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h13v10H3zM16 11l5-3v8l-5-3"/></svg></span>
-      <h3>Contenido e IA</h3>
-      <p>Foto, video, cursos y portales creados con inteligencia artificial.</p>
-      <span class="more">Ver más <i>+</i></span>
-      <svg class="snake" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="25" ry="25" pathLength="100"></rect></svg>
-    </button>
-  </div>
-
-  <div class="drawer" id="drawer">
-    <div class="drawer-in">
-      <div class="panel" id="pn-juegos" role="tabpanel" aria-labelledby="tab-juegos" hidden>
-        <div class="pmock" aria-hidden="true">
-          <div class="combo3"><span class="c1">Juego</span><i>+</i><span class="c2">Landing</span><i>+</i><span class="c3">Reels</span></div>
-          <div class="rank"><div><b>1</b>Ana R.<em>18,920</em></div><div><b>2</b>Luis M.<em>16,400</em></div><div class="me"><b>3</b>Tú<em>12,480</em></div></div>
-        </div>
-        <div class="pcopy">
-          <h3>Tu juego, listo para campaña.</h3>
-          <p>Lo diseñamos con tu marca y le sumamos todo lo que necesita para funcionar.</p>
-          <ul class="chips"><li>Registro de jugadores</li><li>Ranking en vivo</li><li>Premios y cupones</li><li>Bases del concurso</li><li>Reporte de resultados</li></ul>
-          <div class="mix"><span class="mix-t">Se combina con</span><p><strong>Apps:</strong> los jugadores entran directo a tu programa de lealtad. <strong>Contenido:</strong> reels que invitan a jugar.</p></div>
-        </div>
-      </div>
-
-      <div class="panel" id="pn-apps" role="tabpanel" aria-labelledby="tab-apps" hidden>
-        <div class="pmock" aria-hidden="true">
-          <div class="app">
-            <div class="app-top"><span></span><b>Reserva tu mesa</b></div>
-            <div class="days"><i>L</i><i>M</i><i class="on">M</i><i>J</i><i>V</i></div>
-            <div class="slots"><span>1:00</span><span>2:00</span><span class="pick">3:00</span><span>4:00</span><span>5:00</span><span>6:00</span></div>
-            <div class="app-ok">✓ Reservado</div>
-          </div>
-        </div>
-        <div class="pcopy">
-          <h3>La herramienta que tu negocio necesita.</h3>
-          <p>Tú nos cuentas la idea; nosotros la diseñamos, la programamos y la ponemos a funcionar.</p>
-          <ul class="chips"><li>Reservaciones y citas</li><li>Membresías y lealtad</li><li>Pagos y suscripciones</li><li>Tiendas en línea</li><li>Paneles de control</li></ul>
-          <div class="mix"><span class="mix-t">Se combina con</span><p><strong>Juegos:</strong> cada jugador se vuelve usuario de tu app. <strong>Contenido:</strong> cursos y videos dentro de tu plataforma.</p></div>
-        </div>
-      </div>
-
-      <div class="panel" id="pn-contenido" role="tabpanel" aria-labelledby="tab-contenido" hidden>
-        <div class="pmock" aria-hidden="true">
-          <div class="course">
-            <div class="player"><span class="rec"><i></i>REC</span><span class="play"></span><span class="bar"><i></i></span></div>
-            <ul class="mods"><li><i></i>Bienvenida</li><li><i></i>Módulo 1</li><li><i></i>Módulo 2</li><li><i></i>Certificado</li></ul>
-          </div>
-        </div>
-        <div class="pcopy">
-          <h3>Contenido que mueve a tu marca.</h3>
-          <p>Producimos foto y video, y con inteligencia artificial convertimos lo que sabes en cursos y portales.</p>
-          <ul class="chips"><li>Reels y fotografía</li><li>Videos institucionales</li><li>Cursos con IA</li><li>Capacitación para tu equipo</li><li>Portales para clientes</li></ul>
-          <div class="mix"><span class="mix-t">Se combina con</span><p><strong>Juegos:</strong> reels que llevan gente a jugar. <strong>Apps:</strong> tus cursos viven dentro de tu propia plataforma.</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="wrap wins">
   <div class="wins-box">
     <h2 class="display rv">Lo que gana tu marca.</h2>
@@ -1695,7 +1776,7 @@ section.cta{margin-top:28px}
   <div class="cta-box rv">
     <img class="o1" loading="lazy" decoding="async" src="/assets/img/ocho.png" alt="" aria-hidden="true" width="962" height="1400">
     <img class="o2" loading="lazy" decoding="async" src="/assets/img/ocho.png" alt="" aria-hidden="true" width="962" height="1400">
-    <h2 class="display">¿Jugamos?</h2>
+    <h2 class="display">¿Empezamos?</h2>
     <p>Aprende con nosotros o mándanos tu idea. Te respondemos con una propuesta.</p>
     <div class="cta-btns">
       <a class="btn btn-mint js-wa" href="https://wa.me/528187083082" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6z"/></svg>Chatea por WhatsApp</a>
@@ -1744,7 +1825,7 @@ section.cta{margin-top:28px}
   }, 2300);
 
   // Cinta
-  var items = ['HAZLO TÚ CON CLAUDE','AUTOMATIZA TU NEGOCIO','TU NEGOCIO EN LA NUBE','JUEGOS DE MARCA','APPS A LA MEDIDA','O LO HACEMOS POR TI'], t = '';
+  var items = ['APRENDE HACIENDO','CURSOS CON CLAUDE','AUTOMATIZA TU NEGOCIO','TU NEGOCIO EN LA NUBE','SIN ROLLO TÉCNICO','O LO HACEMOS POR TI'], t = '';
   for (var k = 0; k < 4; k++) items.forEach(function(x){ t += '<span>' + x + '<i></i></span>'; });
   document.getElementById('ticker').innerHTML = t;
 
@@ -1987,6 +2068,10 @@ section.cta{margin-top:28px}
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target);}});},{threshold:.5});nums.forEach(function(n){io.observe(n);});}
   else nums.forEach(function(n){n.textContent=(n.dataset.pre||'')+(+n.dataset.count).toLocaleString('es-MX');});
 })();
+</script>
+<script>
+(function(){var r=document.querySelector('.route');if(!r)return;
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('go');o.disconnect();}});},{threshold:.3});o.observe(r);}else r.classList.add('go');})();
 </script>
 
 </body>
