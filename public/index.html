@@ -1274,6 +1274,14 @@ section.cta{margin-top:28px}
 @media (prefers-reduced-motion:reduce){.lc,.xp,.pb b,.lp-btn{animation:none!important;opacity:1!important}.pb b{width:60%}}
 .topbar *,.topbar{animation:none!important}
 .nav-links a.act{color:var(--green-d)}
+.offer{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:30px;background:var(--navy);border-radius:36px;padding:clamp(28px,4vw,52px);margin-bottom:44px;color:#fff}
+@media(max-width:800px){.offer{grid-template-columns:1fr}}
+.offer h3{color:#fff;font-size:clamp(30px,3.4vw,48px);line-height:1.05;margin:6px 0 18px}
+.offer ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:18px;color:#D5DAEC}.offer li::before{content:"✓";color:#5FE0AE;font-weight:900;margin-right:10px}
+.oprice{background:#fff;color:var(--ink);border-radius:28px;padding:28px;display:grid;gap:12px;align-content:center}
+.oprice small{color:var(--txt);font-size:14px}.oprice b{font:900 52px Nunito,sans-serif;color:var(--navy)}.oprice i{font-style:normal;font-size:18px}
+.sample{font-size:12px;font-weight:700;background:var(--yellow);border-radius:999px;padding:4px 10px;justify-self:start}
+.oprice .btn[disabled]{opacity:.6;cursor:not-allowed}.olink{font-weight:700;color:var(--green-d)}
 
 </style>
 </head>
@@ -1302,7 +1310,7 @@ section.cta{margin-top:28px}
     <h1 class="display in d1">Haz que tu negocio<br><span class="rot" aria-live="off"><span class="on">trabaje solo.</span> <span>venda más.</span> <span>se ordene.</span> <span>no dependa de ti.</span></span></h1>
     <p class="lead in d2" style="max-width:500px">Cursos prácticos para automatizar tu negocio con inteligencia artificial y Claude. Aprendes haciendo, con casos reales. Y si prefieres, lo construimos por ti.</p>
     <div class="hero-ctas in d3">
-      <a class="btn btn-green" href="#cursos">Ver cursos<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-green" href="#cursos">Ver el 8C Panel<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="hint" href="#aprende"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#00AF72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Aprende gratis</a>
     </div>
   </div>
@@ -1375,6 +1383,15 @@ section.cta{margin-top:28px}
       <div><span class="eyebrow rv">Escuela 8C</span>
       <h2 class="display h2 rv">Hazlo tú<br>con Claude.</h2></div>
       <p class="lead rv">Cursos prácticos para que tu negocio funcione con inteligencia artificial. Cada lección la aplicas el mismo día.</p>
+    </div>
+    <div class="offer rv">
+      <div class="ocopy"><span class="eyebrow">8C Panel · pago único</span>
+        <h3 class="display">Todo 8 Creativo en un solo panel.</h3>
+        <ul><li>Todos los cursos, por caso de negocio</li><li>Tu dashboard para ordenar tu negocio</li><li>Herramientas y plantillas para Claude</li><li>Acompañamiento de nuestro equipo</li></ul>
+      </div>
+      <div class="oprice"><small>Un solo pago · acceso de por vida</small><b>$1,990 <i>MXN</i></b><span class="sample">Precio de muestra</span>
+        <button class="btn btn-green" type="button" disabled>Pagos muy pronto</button>
+        <a class="olink" href="/panel.html">Ver cómo es el panel →</a></div>
     </div>
     <div class="route" aria-label="Ruta de aprendizaje">
       <div class="rstep rv" style="--i:0"><i>1</i><h3>Entiende la IA</h3><p>Qué es Claude y qué puede hacer por tu negocio hoy.</p></div>
