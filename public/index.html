@@ -1273,6 +1273,7 @@ section.cta{margin-top:28px}
 .demo-row .phone-wrap{flex:0 0 auto;margin:0 auto}
 @media (prefers-reduced-motion:reduce){.lc,.xp,.pb b,.lp-btn{animation:none!important;opacity:1!important}.pb b{width:60%}}
 .topbar *,.topbar{animation:none!important}
+.nav-links a.act{color:var(--green-d)}
 
 </style>
 </head>
@@ -2073,6 +2074,24 @@ section.cta{margin-top:28px}
 <script>
 (function(){var r=document.querySelector('.route');if(!r)return;
 if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('go');o.disconnect();}});},{threshold:.3});o.observe(r);}else r.classList.add('go');})();
+</script>
+<script>
+(function(){
+var G={cursos:['cursos','herramientas'],aprende:['aprende'],servicios:['servicios','juegos','trabajo','diagnostico']};
+var main=document.getElementById('contenido');if(!main)return;
+var secs=[].slice.call(main.children).filter(function(e){return e.tagName==='SECTION'||e.classList.contains('ticker')});
+function tag(e){var id=e.id||'';for(var k in G){if(G[k].indexOf(id)>-1)return k}
+ if(e.classList.contains('wins')||e.classList.contains('steps'))return 'servicios';
+ if(e.id==='caminos'||e.classList.contains('statement'))return 'x';return 'home'}
+secs.forEach(function(e){e.dataset.tab=tag(e)});
+function show(t){secs.forEach(function(e){var k=e.dataset.tab;e.style.display=(t==='home'?(k==='home'||k==='cursos'):(k===t||(t==='cursos'&&k==='home'&&e.classList.contains('hero'))))?'':'none'});
+ document.querySelectorAll('.nav-links a.txt').forEach(function(a){a.classList.toggle('act',a.dataset.t===t)});window.scrollTo(0,0)}
+var map={'#cursos':'cursos','#aprende':'aprende','#herramientas':'cursos','#servicios':'servicios','#diagnostico':'servicios'};
+document.querySelectorAll('a[href^="#"]').forEach(function(a){var t=map[a.getAttribute('href')];if(!t)return;a.dataset.t=t;a.addEventListener('click',function(ev){ev.preventDefault();show(t);if(a.getAttribute('href')==='#diagnostico'){var d=document.getElementById('diagnostico');if(d)d.scrollIntoView()}})});
+var logo=document.querySelector('.topbar a[href="/"]');if(logo)logo.addEventListener('click',function(ev){ev.preventDefault();show('home')});
+show(map[location.hash]||'home');
+document.querySelectorAll('.rv').forEach(function(e){e.classList.add('seen')});
+})();
 </script>
 
 </body>
