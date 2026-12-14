@@ -25,16 +25,16 @@ main{padding:28px;display:grid;gap:22px;align-content:start}
 </style></head><body>
 <div class="note">Vista previa interna de Contenido Infinito · Datos de muestra</div>
 <div class="app">
-<nav class="side"><img src="/assets/img/logo-ocho-creativo.svg" alt="Ocho Creativo"><a class="on" href="#">Inicio</a><a href="#">Cursos</a><a href="#">Mi negocio</a><a href="#">Herramientas</a><a href="#">Ayuda del equipo</a></nav>
+<nav class="side"><img src="/assets/img/logo-ocho-creativo.svg" alt="Ocho Creativo"><a class="on" href="#">Inicio</a><a href="#">Ruta paso a paso</a><a href="#">Prompts para Claude</a><a href="#">Tareas automáticas</a><a href="#">Videos</a><a href="#">Comunidad</a></nav>
 <main>
 <div class="hi"><h1>Hola, Laura</h1><span class="xp">Nivel 3 · 420 XP</span></div>
-<div class="kpis"><div class="k"><b>$8,420</b><span>ventas de hoy</span></div><div class="k"><b>37</b><span>pedidos</span></div><div class="k"><b>12</b><span>clientes por recuperar</span></div><div class="k"><b>4 de 12</b><span>lecciones completadas</span></div></div>
-<h2>Tus cursos por objetivo</h2>
+<div class="kpis"><div class="k"><b>30</b><span>publicaciones del mes listas</span></div><div class="k"><b>3</b><span>tareas automáticas activas</span></div><div class="k"><b>Miércoles</b><span>tu próxima revisión</span></div><div class="k"><b>4 de 12</b><span>pasos completados</span></div></div>
+<h2>Tu ruta: tu negocio en piloto automático</h2>
 <div class="mods" id="mods"></div>
 <h2>Herramientas</h2>
-<div class="tools"><span>Respuestas para WhatsApp</span><span>Cotizador</span><span>Corte del día</span><span>Calendario de contenido</span><span>Prompts para Claude</span></div>
+<div class="tools"><span>Ficha de tu marca</span><span>Generador de ideas</span><span>Guiones de reels</span><span>Carruseles</span><span>Historias que venden</span><span>Calendario y juntas</span></div>
 </main></div>
 <script>
-const M=[["Saca tu negocio del WhatsApp","#00AF72",80],["Tu negocio en un tablero","#27306B",40],["Recupera clientes","#008A5A",10],["Campañas que se juegan","#FFC93C",0]];
+const M=[["Enséñale tu marca a Claude","#00AF72",100],["Tu mes de contenido en 1 hora","#27306B",60],["Tareas automáticas y calendario","#008A5A",20],["Revisión semanal y mejora","#FFC93C",0]];
 document.getElementById('mods').innerHTML=M.map((m,i)=>`<div class="m"><div class="t" style="background:${m[1]}">Módulo ${i+1}</div><h3>${m[0]}</h3><div class="bar"><b style="width:${m[2]}%"></b></div><small>${m[2]}% completado</small></div>`).join('');
 </script></body></html>
