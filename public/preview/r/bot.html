@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tu checklist: el bot de WhatsApp que vende · ∞ Infinito by 8 Creativo</title>
+<meta name="theme-color" content="#27306B">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/preview/p.css">
+<style>
+.hero{padding:44px 0 70px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(40px,5vw,72px);margin:16px 0 18px}
+.from{display:inline-flex;align-items:center;gap:10px;background:var(--n);color:#fff;border-radius:16px;padding:10px 14px;font:800 14px Nunito,sans-serif}
+.from i{width:34px;height:34px;border-radius:10px;background:var(--p);display:grid;place-items:center;font-style:normal}
+/* phone chat demo */
+.ph{width:320px;max-width:100%;margin:0 auto;height:560px;background:var(--k);border-radius:48px;padding:11px;box-shadow:0 50px 100px rgba(39,48,107,.28);position:relative}
+.ph::before{content:"";position:absolute;top:20px;left:50%;width:90px;height:24px;margin-left:-45px;background:var(--k);border-radius:20px;z-index:3}
+.scr{height:100%;border-radius:38px;overflow:hidden;background:#ECE5DD;display:flex;flex-direction:column}
+.wh{background:#075E54;color:#fff;padding:50px 16px 12px;display:flex;align-items:center;gap:10px}
+.wh b{width:36px;height:36px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:900 15px Nunito}
+.wh strong{font:900 15px Nunito,sans-serif;display:block}.wh small{font-size:11.5px;opacity:.85}
+.msgs{flex:1;padding:14px 10px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end}
+.m{max-width:84%;font-size:13.5px;line-height:1.35;padding:9px 11px;border-radius:12px;background:#fff;animation:inUp .4s both}
+.m.o{align-self:flex-end;background:#DCF8C6}
+.m.ok{align-self:center;background:var(--g);color:#fff;font:900 13px Nunito,sans-serif;border-radius:99px}
+.m small{display:block;text-align:right;font-size:10px;color:#8a9;margin-top:2px}
+.clock{position:absolute;right:-20px;top:120px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 20px 40px rgba(39,48,107,.18);font:900 14px Nunito,sans-serif;color:var(--n);text-align:center;animation:floatr 6s ease-in-out infinite}
+.clock b{display:block;font-size:30px;color:var(--gd)}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr}.clock{right:0}}
+/* checklist */
+.cl{padding:40px 0 110px}
+.clbox{background:var(--s);border-radius:44px;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.prog{position:sticky;top:110px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.ring{width:190px;height:190px;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:16}
+.ring .bgc{stroke:#fff}.ring .fgc{stroke:var(--g);stroke-linecap:round;transition:stroke-dashoffset .6s cubic-bezier(.16,.84,.24,1)}
+.ring div{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:900 44px Nunito,sans-serif;color:var(--n);line-height:1}
+.ring div small{display:block;font-size:14px;color:var(--t);margin-top:4px}
+.items{display:grid;gap:12px}
+.it{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:22px;padding:18px 20px;cursor:pointer;transition:transform .3s,box-shadow .3s;user-select:none}
+.it:hover{transform:translateX(6px);box-shadow:0 14px 30px rgba(39,48,107,.08)}
+.it .bx{width:30px;height:30px;border-radius:10px;border:3px solid var(--gr);flex:0 0 auto;display:grid;place-items:center;transition:all .3s cubic-bezier(.34,1.56,.64,1)}
+.it.on .bx{background:var(--g);border-color:var(--g);transform:scale(1.1)}
+.it .bx svg{opacity:0;transition:opacity .2s}.it.on .bx svg{opacity:1}
+.it h3{font-size:19px}
+.it p{color:var(--t);font-size:15.5px;margin-top:4px}
+.it.on h3{color:var(--gd)}
+.prompt{margin-top:26px;background:var(--n2);color:#E8ECFF;border-radius:22px;padding:22px;font:15px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap}
+.prompt small{display:block;font:800 12px Nunito,sans-serif;color:#7DF0C2;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+@media(max-width:900px){.clbox{grid-template-columns:1fr}.prog{position:static;flex-direction:row;align-items:center}.ring{width:130px;height:130px}.ring div{font-size:32px}}
+/* upsell */
+.up{background:var(--n);padding:110px 0;position:relative;overflow:hidden}
+.up .bg8{position:absolute;right:-10%;top:-30%;width:700px;opacity:.06;animation:float 10s ease-in-out infinite}
+.up h2{color:#fff;text-align:center;max-width:900px;margin:0 auto}
+.up .lead{color:#C9CFEA;text-align:center;max-width:640px;margin:18px auto 0}
+.stack{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0}
+.sx{background:rgba(255,255,255,.07);border-radius:24px;padding:22px;color:#fff;transition:transform .35s cubic-bezier(.34,1.4,.64,1),background .3s}
+.sx:hover{transform:translateY(-8px);background:rgba(255,255,255,.12)}
+.sx.you{background:var(--g)}
+.sx small{font:800 12px Nunito,sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+.sx h3{color:#fff;font-size:20px;margin-top:6px}
+.up .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+@media(max-width:900px){.stack{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="logo" href="/preview/"><img src="/assets/img/logo-ocho-creativo.svg" alt="Ocho Creativo" width="152" height="38"><span>∞ Infinito</span></a>
+  <nav class="nav"><a class="l" href="#checklist">Tu checklist</a><a class="l" href="#hazlo">Hazlo por mí</a><a class="btn bg" href="/preview/#precio">Ver todo</a></nav>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="w">
+    <div>
+      <span class="from rv"><i>▶</i>Del video "Dos taquerías, mismo pastor"</span>
+      <h1 class="rv d1">Aquí está tu checklist: <span class="g">el WhatsApp que vende solo.</span></h1>
+      <p class="lead rv d2">Los 7 puntos que tiene un bot que sí vende (y no solo manda un menú). Márcalos conforme los tengas listos.</p>
+      <div class="ctas rv d3" style="display:flex;gap:18px;flex-wrap:wrap;margin-top:26px"><a class="btn bg glow" href="#checklist">Ver el checklist</a></div>
+    </div>
+    <div class="rv d2" style="position:relative">
+      <div class="clock">Respuesta en<b id="sec">3 s</b></div>
+      <div class="ph"><div class="scr"><div class="wh"><b>P</b><div><strong>Tacos El Primo</strong><small>en línea</small></div></div><div class="msgs" id="wa"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cl" id="checklist">
+  <div class="w">
+    <div class="clbox rv">
+      <div class="prog">
+        <div class="ring"><svg viewBox="0 0 200 200" width="100%" height="100%"><circle class="bgc" cx="100" cy="100" r="84"/><circle class="fgc" id="fg" cx="100" cy="100" r="84" stroke-dasharray="528" stroke-dashoffset="528"/></svg><div><span><span id="done">0</span>/7<small>listos</small></span></div></div>
+        <div><h2 style="font-size:clamp(28px,3vw,40px)">Tu bot, punto por punto</h2><p class="lead" style="margin-top:10px">Toca cada punto cuando lo tengas.</p></div>
+      </div>
+      <div>
+        <div class="items" id="items">
+          <div class="it"><span class="bx"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Contesta en segundos</h3><p>Saluda y pregunta qué necesita, a cualquier hora.</p></div></div>
+          <div class="it"><span class="bx"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Precios reales y fotos</h3><p>Nada de "pregunte en sucursal". La respuesta completa al instante.</p></div></div>
+          <div class="it"><span class="bx"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Toma el pedido o la cita</h3><p>Que el cliente pueda comprar sin esperar a un humano.</p></div></div>
+          <div class="it"><span class="bx"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Pasa a un humano cuando hace falta</h3><p>Quejas o casos raros llegan a tu equipo, con todo el contexto.</p></div></div>
+          <div class="it"><span class="bx"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Guarda el contacto</h3><p>Cada conversación suma un cliente a tu base de datos.</p></div></div>
+          <div class="it"><span class="bx"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Da seguimiento solo</h3><p>"¿Te llegó bien tu pedido?" y un recordatorio si no terminó de comprar.</p></div></div>
+          <div class="it"><span class="bx"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div><h3>Habla como tu negocio</h3><p>Con tu tono, tus palabras y tus horarios. Que no suene a robot.</p></div></div>
+        </div>
+        <div class="prompt rv"><small>Empieza hoy: copia esto en Claude</small>Tengo [tu negocio] en [tu ciudad]. Escríbeme las respuestas de WhatsApp para las 10 preguntas que más me hacen (precio, horario, ubicación, envío…), con mi tono amable y cercano, y un mensaje de seguimiento para quien no terminó su pedido.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="up">
+  <img class="bg8" src="/assets/img/ocho.png" alt="" aria-hidden="true">
+  <div class="w">
+    <h2 class="h2 rv">Este checklist es 1 de <span class="g">miles de estrategias.</span></h2>
+    <p class="lead rv d1">Con un solo pago tienes todas: para que tus clientes regresen, aproveches tu base de datos y vendas más, con prompts listos para tu IA.</p>
+    <div class="stack">
+      <div class="sx you rv"><small>Ya lo tienes</small><h3>Bot de WhatsApp que vende</h3></div>
+      <div class="sx rv d1"><small>Clientes que regresan</small><h3>Tarjeta de sellos con 2 de regalo</h3></div>
+      <div class="sx rv d2"><small>Precios y ventas</small><h3>El paquete señuelo</h3></div>
+      <div class="sx rv d3"><small>Reseñas</small><h3>Pide la reseña en el momento feliz</h3></div>
+    </div>
+    <div class="ctas rv"><a class="btn bg glow" href="/preview/#precio">Quiero todas las estrategias</a><a class="btn bw" href="/preview/#ejemplo">Ver cómo es por dentro</a></div>
+  </div>
+</section>
+
+<section class="lead-sec" id="hazlo">
+  <div class="w lf">
+    <div class="side">
+      <span class="eyebrow rv" style="background:#fff"><i></i>Hazlo por mí</span>
+      <h2 class="h2 rv d1">¿Prefieres que te armemos <span class="g">tu bot?</span></h2>
+      <p class="lead rv d2">Lo diseñamos, lo conectamos a tu WhatsApp y lo dejamos funcionando. Déjanos tus datos y te mandamos propuesta.</p>
+    </div>
+    <form class="card rv d1" id="leadForm" autocomplete="on">
+      <input type="hidden" name="necesita" value="Bot de WhatsApp">
+      <div class="row2"><div class="fld"><label for="f1">Tu nombre</label><input id="f1" name="nombre" required></div><div class="fld"><label for="f2">Negocio</label><input id="f2" name="negocio" required></div></div>
+      <div class="row2"><div class="fld"><label for="f3">WhatsApp</label><input id="f3" name="whatsapp" type="tel" inputmode="tel" required></div><div class="fld"><label for="f4">Correo</label><input id="f4" name="correo" type="email" required></div></div>
+      <div class="fld"><label for="f7">¿Cuántos mensajes recibes al día? (aprox.)</label><select id="f7" name="mensaje"><option>Menos de 20</option><option>20 a 100</option><option>Más de 100</option></select></div>
+      <button class="btn bg" type="submit">Quiero mi bot</button>
+      <p class="fine">Te contactamos en menos de 24 horas hábiles.</p>
+      <div class="ok" id="ok"><span class="tick"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><h3>¡Listo! Ya tenemos tus datos.</h3><p class="lead">Te escribimos muy pronto.</p><a class="btn bo" id="waBtn" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft"><div class="w">
+  <img src="/assets/img/logo-ocho-creativo.svg" alt="Ocho Creativo" width="136" height="34">
+  <nav><a href="/preview/">∞ Infinito</a><a href="/empresa.html">Conoce 8 Creativo</a></nav>
+  <span>Monterrey, N.L. · © 2026</span>
+</div></footer>
+<div class="mbar"><a class="btn bg" href="/preview/#precio">Quiero todas las estrategias</a></div>
+
+<script src="/preview/p.js"></script>
+<script>
+(()=>{
+const WA=[['¿Tienen servicio a domicilio?',''],['¡Sí! 🌮 Aquí va el menú con precios. ¿Qué se te antoja?','o'],['3 de pastor y una horchata',''],['Listo: $145. ¿A qué dirección te lo mando?','o'],['Pedido #128 confirmado','ok']];
+const wa=$('#wa');let run=false,tk=0;
+async function loop(){const my=++tk;while(run&&my===tk){wa.innerHTML='';let s=3;
+  for(const [t,c] of WA){if(!run||my!==tk)return;const d=document.createElement('div');d.className='m '+c;d.innerHTML=t+(c==='ok'?'':'<small>12:0'+wa.children.length+'</small>');wa.appendChild(d);$('#sec').textContent=(c==='o'?2+Math.round(Math.random()*2):s)+' s';await sleep(1200)}
+  await sleep(2600)}}
+whenVisible(wa,()=>{run=true;loop()},()=>{run=false;tk++});
+const its=$$('#items .it'),fg=$('#fg');
+function upd(){const n=its.filter(i=>i.classList.contains('on')).length;$('#done').textContent=n;fg.style.strokeDashoffset=528-528*n/7}
+its.forEach(i=>i.addEventListener('click',()=>{i.classList.toggle('on');upd()}));
+})();
+</script>
+</body>
+</html>
